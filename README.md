@@ -20,6 +20,20 @@ numbers, and a CI gate fails any change that makes answers less faithful.
 dashboard and API running locally with local models (Qwen3-4B generator, bge-reranker), at real speed, so the
 waits you see are real model latency. Only five circulars are uploaded in it, not the full 92, and the page hosting the widget is a simple one written for the demo. No slides. The voiceover is synthetic, generated locally with the Kokoro text-to-speech model from a script I wrote.
 
+## Screenshots
+
+**Dashboard:** a knowledge base of SEBI circulars, each document tagged with a month and a published date.
+
+![Knowledge base with tagged documents](docs/screenshots/1-knowledge-base-tagged-documents.png)
+
+**Playground:** a question answered from the circulars, with numbered citations to document and page.
+
+![A cited answer in the playground](docs/screenshots/2-cited-answer.png)
+
+**Embedded widget:** the chatbot on a client's page, answering with the same citations. The host page is a simple one written for the demo; the widget is the real one.
+
+![The embedded chatbot widget](docs/screenshots/3-embedded-chatbot-widget.png)
+
 ## Results
 
 Local 4B generator (Qwen3-4B), 8B judge, 92 documents, 122 questions (102 answerable, 20 not).
